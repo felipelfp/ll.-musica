@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="D.A.W.LOAD - Timbres, Plugins e Cursos para Produção Musical">    <meta name="author" content="Felipe Possa">
+
+    <div class="caixa-video">
+        <video src="./Imagens/Teclado_Ana_Nóbrega_Oceanos_Refrao.mp4" loop muted autoplay></video>
+        <div class="mascara"></div>
+
+
+        <title>D.A.W.LOAD - Timbres, Plugins e Cursos</title>
+        <link rel="stylesheet" href="stylos.css">
+        <link rel="icon" href="./Imagens/IMG-20250913-WA0037-removebg-preview.png" type="image/x-icon">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h2>D.A.W.LOAD</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#" class="nav-link active" data-tab="home">Home</a></li>
+                    <li><a href="#" class="nav-link" data-tab="bibliotecas">Bibliotecas Premium</a></li>
+                    <li><a href="#" class="nav-link" data-tab="pads">Bibliotecas Free</a></li>
+                    <li><a href="#" class="nav-link" data-tab="reaper">Cursos</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+       
+        <section id="home" class="tab-content active">
+            <div class="hero">
+                <h1>Bem-vindo ao D.A.W.LOAD</h1>
+                <p>Os melhores timbres, plugins e cursos para sua produção musical</p>
+            </div>
+
+            <div class="infinity-carousel">
+                <h2>Infinity</h2>
+                <div class="carousel-container">
+                    <div class="carousel-track">
+                        <div class="carousel-slide">
+
+                            <img src="./Imagens/IMG-20250913-WA0037.jpg" alt="Studio Setup">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="./Imagens/IMG-20250913-WA0041.jpg" alt="Mixing Console">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="./Imagens/IMG-20250913-WA0042.jpg" alt="Audio Equipment">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="./Imagens/IMG-20250913-WA0035.jpg" alt="Music Production">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+       
+        <section id="bibliotecas" class="tab-content">
+            <div class="section-header">
+                <h1>Bibliotecas Premium</h1>
+                <p>Timbres premium para suas produções - Ja pensou em tocar com sons de teclados proficionais?</p>
+            </div>
+            <div class="products-grid">
+                <div class="product-card">
+                    <img src="./Imagens/Infinity pads.jpg" alt="Teclado Original">
+                    <h3>Infinity Pads</h3>
+                    <p class="product-type">Piano Acústico</p>
+                    <div class="price">R$ 39,00</div>
+                    <button class="buy-btn" onclick="redirectToHotmart('teclado-original')">Comprar Agora</button>
+                </div>
+                <div class="product-card">
+                    <img src="./Imagens/Infinity mix.jpg" alt="Teclado Holanda">
+                    <h3>Infinity Mix</h3>
+                    <p class="product-type">Sintetizador Vintage</p>
+                    <div class="price">R$ 89,99</div>
+                    <button class="buy-btn" onclick="redirectToHotmart('teclado-holanda')">Comprar Agora</button>
+                </div>
+                <div class="product-card">
+                    <img src="./Imagens/IMG-20250913-WA0035.jpg" alt="Strings Orquestra">
+                    <h3>aBBa Keys</h3>
+                    <p class="product-type">Cordas Sinfônicas</p>
+                    <div class="price">R$ 220,00</div>
+                    <button class="buy-btn" onclick="redirectToHotmart('strings-orquestra')">Comprar Agora</button>
+                </div>
+                <div class="product-card">
+                    <img src="./Imagens/+expansão.jpg" alt="Bass Vintage">
+                    <h3>Vst Stage + expansão</h3>
+                    <p class="product-type">Baixo Analógico</p>
+                    <div class="price">R$ 399,00</div>
+                    <button class="buy-btn" onclick="redirectToHotmart('bass-vintage')">Comprar Agora</button>
+                </div>
+
+            </div>
+        </section>
+
+        
+        <section id="pads" class="tab-content">
+            <div class="section-header">
+                <h1>Pads e Texturas</h1>
+                <p>Atmospheres e pads para suas tracks</p>
+            </div>
+            <div class="products-grid">
+                <div class="product-card">
+                    <img src="./Imagens/Grandstage.jpg" alt="Pad Contínuo">
+                    <h3>Grand Stage</h3>
+                    <p class="product-type">Atmosfera Ambient</p>
+                   
+                    <button class="buy-btn" onclick="redirectToHotmart('pad-warm')">Gratuito !</button>
+                </div>
+                <div class="product-card">
+                    <img src="./Imagens/review.jpg" alt="Pad Evolving">
+                    <h3>Review</h3>
+                    <p class="product-type">Texturas Dinâmicas</p>
+                   
+                    <button class="buy-btn" onclick="redirectToHotmart('pad-warm')">Gratuito !</button>
+                </div>
+                <div class="product-card">
+                    <img src="./Imagens/worpho.jpg" alt="Pad Espacial">
+                    <h3>worship Stage</h3>
+                    <p class="product-type">Sons Cósmicos</p>
+               <button class="buy-btn" onclick="redirectToHotmart('pad-warm')">Gratuito !</button>
+                </div>
+                <div class="product-card">
+                    <img src="./Imagens/intimate.jpg" alt="Pad Warm">
+                    <h3>intimate</h3>
+                    <p class="product-type">Texturas Quentes</p>
+                   
+                    <button class="buy-btn" onclick="redirectToHotmart('pad-warm')">Gratuito !</button>
+                </div>
+
+            </div>
+        </section>
+
+        
+        <section id="reaper" class="tab-content">
+            <div class="section-header">
+                <h1>Plugins para Reaper</h1>
+                <p>Extensions e templates profissionais</p>
+            </div>
+            <div class="products-grid">
+                <div class="product-card">
+                    <img src="./Imagens/Curs.jpg" alt="Template Mix Pro">
+                    <h3>Curso reaper do zero
+                    </h3>
+                    <p class="product-type">Template Profissional</p>
+                    <div class="price">R$ 15,00</div>
+                    <button class="buy-btn" onclick="redirectToHotmart('template-mix-pro')">Comprar Agora</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="./Imagens/Curs.jpg" alt="Template Mix Pro">
+                    <h3>Curso reaper do zero
+                    </h3>
+                    <p class="product-type">Template Profissional</p>
+                    <div class="price">R$ 15,00</div>
+                    <button class="buy-btn" onclick="redirectToHotmart('template-mix-pro')">Comprar Agora</button>
+                </div>
+               
+               
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="./Imagens/IMG-20250913-WA0037-removebg-preview.pn" alt="D.A.W.LOAD">
+                    <h3>D.A.W.LOAD</h3>
+                    <p>Timbres, Plugins e Cursos</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#" class="nav-link active" data-tab="home">Home</a></li>
+                        <li><a href="#" class="nav-link" data-tab="bibliotecas">Bibliotecas Free</a></li>
+                        <li><a href="#" class="nav-link" data-tab="pads">Bibliotecas Premium</a></li>
+                        <li><a href="#" class="nav-link" data-tab="reaper">Cursos</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contato</h4>
+                    <p><i class="fas fa-phone"></i> (13) 99129-8707</p>
+                    <p><i class="fas fa-envelope"></i>d.a.w.loadoficial@gmail.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> São Paulo - SP</p>
+                </div>
+                <div class="footer-social">
+                    <h4>Redes Sociais</h4>
+                    <div class="social-links">
+                        <a href="" target="_blank">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://wa.me/5541988129451" target="_blank">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="#" target="_blank">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 D.A.W.LOAD. Todos os direitos reservados.</p>
+                <p>Desenvolvido por <a href="https://github.com/felipelfp" target="_blank">Felipe Possa</a></p>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
